@@ -1,4 +1,4 @@
-
+# A Simple Chat Room Project in C for CSC209 Project
 
 A small TCP chat server and client for the CSC209 sockets project.
 
