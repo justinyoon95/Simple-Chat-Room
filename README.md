@@ -1,4 +1,9 @@
-# A Simple Chat Room Project in C for CSC209 Project
+# A Simple TCP Chat Room Application in C
+
+
+### Contributors
+* [Rohan Kuan](https://github.com/rohanuoft)
+* [Justin Yoon](https://github.com/justinyoon95)
 
 A small TCP chat server and client for the CSC209 sockets project.
 
