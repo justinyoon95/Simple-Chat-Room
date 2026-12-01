@@ -35,6 +35,9 @@
  * contains only letters, digits, '_' or '-'. Commands are the whole first
  * word, case-sensitive. "WHO" is a command; to chat that word, send
  * "MSG WHO".
+ * Academic integrity
+ * ------------------
+ * Written with assistance from ChatGPT (OpenAI), November 2026.
  *
  */
 
